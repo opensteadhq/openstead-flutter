@@ -1,0 +1,15 @@
+name: openstead_flutter
+description: Flutter client for the Openstead Data API, Auth, Storage, Realtime, and Functions.
+version: 0.1.0
+homepage: https://openstead.tech/docs
+repository: https://github.com/opensteadhq/openstead-flutter
+issue_tracker: https://github.com/opensteadhq/openstead-flutter/issues
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+  flutter: '>=3.35.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  supabase_flutter: ^2.18.6
